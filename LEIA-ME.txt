@@ -1,0 +1,17 @@
+FISICULTURISMO: JORNADA DOS CAMPEÕES — PACOTE PWA
+
+Este pacote prepara o jogo para funcionar como aplicativo instalável (PWA).
+
+PARA INSTALAR NO IPHONE:
+1. Publique o conteúdo desta pasta em um endereço HTTPS (por exemplo, hospedagem estática).
+2. Abra o endereço no Safari do iPhone.
+3. Toque em Compartilhar > Adicionar à Tela de Início.
+4. Abra pelo ícone criado.
+
+IMPORTANTE:
+- O pacote ainda precisa estar hospedado em HTTPS para instalação PWA no iPhone.
+- O save atual usa armazenamento local do navegador. Não limpe os dados do Safari e exporte o progresso periodicamente.
+- Esta etapa não publica automaticamente na App Store.
+
+PARA APP STORE:
+É necessário criar um app iOS empacotando o jogo, compilar e assinar com Xcode, ter uma conta Apple Developer elegível e enviar para revisão da Apple. A inscrição no programa de desenvolvedor é feita por um adulto responsável se o criador ainda for menor de idade.
